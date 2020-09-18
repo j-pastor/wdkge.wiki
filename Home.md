@@ -14,4 +14,13 @@ WDKGE is PHP library with the following requirements:
 * php-CURL extension installed.
 * php-mbstring (multibyte) extension installed.
 
+## How to use
+
+The library can be referenced by PHP in the usual way using the include or require statements:
+
+`include("wdkge-lib.php");` or `require("wdkge-lib.php");`
+
+
+
+
 
