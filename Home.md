@@ -5,3 +5,13 @@ Possibly in the future we will encourage ourselves to write this library in Pyth
 WDKGE launches the Wikidata exploration process from one or more start items.
 
 The exploration can be expanded by as many levels as desired. However, due to the large amount of data on Wikidata, the volume of information that can be collected can be enormous and in many cases most of it irrelevant depending on the purpose of the exploration process. For this reason, WDKGE allows defining a series of rules in a configuration file. These rules allow you to control the behavior of the scan process.
+
+## Requeriments
+
+WDKGE is PHP library with the following requirements:
+
+* PHP 7.2 or greater.
+* php-CURL extension installed.
+* php-mbstring (multibyte) extension installed.
+
+
