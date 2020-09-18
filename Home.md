@@ -20,10 +20,10 @@ The library can be referenced by PHP in the usual way using the include or requi
 
 `include("wdkge-lib.php");` or `require("wdkge-lib.php");`
 
-The directory of PHP script the uses the library must contains two sub-directories:
+The directory where the PHP script that uses the library is located must contain the following sub-directories:
 
-* `conf/`: store the configuration files with the exploration rules
-* `results/`: a writable directory to store the results of the exploration.
+* `conf`: store the configuration files with the exploration rules
+* `results`: a writable directory to store the results of the exploration.
 
 
 
